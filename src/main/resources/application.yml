@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: pantry
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pantry?createDatabaseIfNotExist=true
+    username: postgres
+    password: postgrespassword
+  jpa:
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
